@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sitemap, Robots, and Open Graph with X Card Generator",
+  "description": "An elegant, interactive utility to generate, validate, and customize sitemap.xml, robots.txt, and complete social sharing tags (Open Graph \u0026 Twitter/X card metadata) with stunning live simulation displays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

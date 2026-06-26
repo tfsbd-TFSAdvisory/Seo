@@ -1,0 +1,7 @@
+# cPanel Apache Settings for React Routing in /seo
+RewriteEngine On
+RewriteBase /seo/
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /seo/index.html [L]

@@ -1,0 +1,7 @@
+# https://www.robotstxt.org/robotstxt.html
+# Robots.txt file for Sitemap & Robots Generator app
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ais-pre-6ckpiloiwv4trlne7f5azr-139655912449.asia-east1.run.app/sitemap.xml
